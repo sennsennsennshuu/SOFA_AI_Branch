@@ -1,0 +1,116 @@
+# dist/en/ambiguity.txt
+# 英语歌词常见歧义读法说明（ARPAbetPlus 音素方案）
+# 直接注入 LLM prompt
+
+【一、功能词弱读 / 强读】
+英语功能词在歌词中根据重音位置有强读和弱读两种形式：
+
+- 「a」  : 弱读 AX，强读 EY
+- 「an」 : 弱读 AX N，强读 AE N
+- 「the」: 后接辅音弱读 DH AX，后接元音弱读 DH IY，强调时读 DH IY
+- 「and」: 弱读 AX N，强读 AE N D
+- 「to」 : 弱读 T AX，强读 T UW
+- 「of」 : 弱读 AX V，强读 AA V
+- 「for」: 弱读 F AX R，强读 F AO R
+- 「at」 : 弱读 AX T，强读 AE T
+- 「can」: 肯定弱读 K AX N，强调/否定 can't 读 K AE N
+- 「was」: 弱读 W AX Z，强读 W AA Z
+- 「have」: 助动词弱读 AX V，实义动词强读 HH AE V
+- 「had」: 助动词弱读 AX D，实义动词强读 HH AE D
+- 「has」: 助动词弱读 AX Z，实义动词强读 HH AE Z
+- 「him」: 弱读 IH M（省略 h），强读 HH IH M
+- 「her」: 弱读 AX R，强读 HH ER
+- 「them」: 弱读 DH AX M，强读 DH EH M
+- 「from」: 弱读 F R AX M，强读 F R AA M
+
+【二、美式闪音 DX（flap）】
+美式英语中 t/d 在两个元音之间（或 r 之后、弱读音节）变为闪音 DX（ɾ）：
+
+- better   → B EH DX AX R（不读 T）
+- butter   → B AH DX AX R
+- city     → S IH DX IY
+- water    → W AO DX AX R
+- little   → L IH DX EL
+- rider    → R AY DX AX R
+- body     → B AA DX IY
+- ready    → R EH DX IY
+- matter   → M AE DX AX R
+- beautiful → B Y UW DX AX F AX L
+- 注意：句尾、重读音节前的 t 不变闪音，如 stop → S T AA P
+
+【三、TR / DR 卷舌组合】
+英语 tr/dr 在歌词中读卷舌塞音+r，而非独立 T+R / D+R：
+
+- tr → TR（ʈɹ）: tree, trip, true, try, trust, train, dream
+  tree  → TR IY
+  true  → TR UW
+  train → TR EY N
+  trust → TR AH S T
+
+- dr → DR（ɖɹ）: draw, drive, dream, drop, drum
+  draw  → DR AO
+  drive → DR AY V
+  dream → DR IY M
+  drum  → DR AH M
+
+- 注意：跨词边界（如 at rest）不合并为 TR/DR
+
+【四、元音弱化 AX（schwa）】
+非重读音节的元音通常弱化为 AX（ə）：
+
+- about   → AX B AW T（第一音节弱化）
+- ago     → AX G OW
+- common  → K AA M AX N（第二音节弱化）
+- human   → HH Y UW M AX N
+- problem → P R AA B L AX M
+- open    → OW P AX N
+- taken   → T EY K AX N
+- garden  → G AA R D AX N
+- heaven  → HH EH V AX N
+- 歌词中重读位置改变时，AX 可能恢复为完整元音
+
+【五、r 化元音 ER / AXR】
+- 重读 r 化元音用 ER：bird, hurt, turn, world
+  bird  → B ER D
+  world → W ER L D
+- 非重读 r 化元音用 AXR：butter, river, teacher
+  river   → R IH V AX R
+  teacher → T IY CH AX R
+- 歌词拉长时 ER 和 AXR 区别尤为重要
+
+【六、成节辅音 EL / EM / EN】
+词尾弱读音节中辅音可直接成节，不带元音：
+
+- EL（成节 l）: bottle → B AA T EL，little → L IH T EL
+- EM（成节 m）: rhythm → R IH DH EM，prism → P R IH Z EM
+- EN（成节 n）: button → B AH T EN，hidden → HH IH D EN，cotton → K AA T EN
+- 歌词演唱时成节辅音往往带出 AX，标注时以实际演唱为准
+
+【七、常见多音词】
+- read  : 现在时 R IY D，过去时 R EH D
+- lead  : 动词 L IY D，名词（金属）L EH D
+- live  : 动词 L IH V，形容词 L AY V
+- wind  : 名词（风）W IH N D，动词（绕）W AY N D
+- tear  : 眼泪 T IH R，撕裂 T EH R
+- bow   : 鞠躬 B AW，弓/船头 B OW
+- row   : 划船 R OW，争吵 R AW
+- close : 形容词 K L OW S，动词 K L OW Z
+- house : 名词 HH AW S，动词 HH AW Z
+- use   : 名词 Y UW S，动词 Y UW Z
+- either: 美式 IY DH AX R，英式 AY DH AX R
+- neither: 美式 N IY DH AX R，英式 N AY DH AX R
+- often : 常见 AO F AX N，部分人读 AO F T AX N（t不省略）
+- just  : 强读 JH AH S T，弱读 JH AX S T
+
+【八、连读 / 省音现象（歌词常见）】
+- 词尾辅音 + 词首相同辅音 → 只发一次: "good day" → G UH D EY（不双写）
+- 词尾 t/d + 辅音 → t/d 常省略: "next day" → N EH K S EY
+- going to → G OW IH NG T AX（口语 gonna）
+- want to  → W AA N T AX（口语 wanna）
+- 歌词以 ASR 识别文本为准，不强制合并连读
+
+【九、歌词演唱特有】
+- 词尾 -ing 常唱成 -in': singing → S IH NG IH N（省略 G）
+- 词尾 -er 拖音时写 AXR，不拆分成多音节
+- 句尾停顿前的清塞音（p/t/k）常做喉塞音处理，音素仍标原音素
+- 歌词中 h 有时省略：「him」唱作 IH M（视 ASR 识别结果为准）
